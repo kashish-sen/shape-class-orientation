@@ -6,3 +6,11 @@ mlruns/
 venv/
 *.pth
 saved_model/
+train/
+test/
+val/
+*.pth
+saved_model/
+mlruns/
+mlflow.db
+model.pth
